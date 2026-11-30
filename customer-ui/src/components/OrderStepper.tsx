@@ -13,7 +13,8 @@ const STEPS: { status: OrderStatus; titleKey: StringKey; descKey: StringKey; ico
 // Vertical live-tracking stepper — current node pulses with a saffron glow.
 export default function OrderStepper({ order, t }: { order: Order; t: TFunc }) {
   const now = useNow(1000);
-  const currentIdx = STEPS.findIndex((s) => s.status === order.status);
+  const normalizedStatus = (order.status as string) === "new" ? "placed" : order.status;
+  const currentIdx = STEPS.findIndex((s) => s.status === normalizedStatus);
   const elapsedMs = now - new Date(order.created_at).getTime();
   const remainingMs = order.prep_seconds * 1000 - elapsedMs;
   const etaMin = Math.max(1, Math.ceil(remainingMs / 60000));

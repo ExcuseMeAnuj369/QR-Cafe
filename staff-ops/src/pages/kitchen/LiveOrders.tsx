@@ -23,7 +23,7 @@ export function LiveOrders() {
   const [reason, setReason] = useState('spoiled-ingredient');
 
   const filtered = orders
-    .filter(o => o.status !== 'awaiting_advance') // Kitchen only cooks dispatched orders; waiter pushes orders to kitchen
+    .filter(o => o.status !== 'awaiting_advance' && o.status !== 'new' && o.status !== 'awaiting_dispatch') // Kitchen only cooks when waiter pushes to kitchen (preparing/ready)!
     .filter(o => filter === 'all' || o.status === filter)
     .filter(o => {
       if (selectedStation === 'All') return true;

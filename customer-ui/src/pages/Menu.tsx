@@ -169,6 +169,8 @@ export default function Menu() {
     placeOrder.mutate({
       items: cart.lines.map((l) => ({
         item_id: l.item.id,
+        name: l.item.name,
+        price: l.unit / 100,
         qty: l.qty,
         spice: l.spice,
         addon_ids: l.addon_ids,

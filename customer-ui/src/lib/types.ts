@@ -243,6 +243,8 @@ export interface ScanRequest {
 
 export interface OrderItemIn {
   item_id: string;
+  name?: LocalizedText | string;
+  price?: number;
   qty: number;
   spice: SpiceLevel | null;
   addon_ids: string[];

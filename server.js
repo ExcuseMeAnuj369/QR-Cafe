@@ -23,6 +23,29 @@ const MIME_TYPES = {
   '.ttf': 'font/ttf'
 };
 
+const MENU_CATALOG = {
+  'item-samosa': { name: 'Crispy Punjabi Samosas (2 pcs)', price: 90, station: 'Grill' },
+  'item-paneer-tikka': { name: 'Tandoori Paneer Tikka', price: 280, station: 'Tandoor' },
+  'item-butter-chicken': { name: 'Classic Butter Chicken', price: 380, station: 'Grill' },
+  'item-dal-makhani': { name: 'Dal Makhani Handi', price: 240, station: 'Grill' },
+  'item-butter-naan': { name: 'Butter Garlic Naan', price: 65, station: 'Tandoor' },
+  'item-dum-biryani': { name: 'Awadhi Dum Biryani', price: 320, station: 'Grill' },
+  'item-gulab-jamun': { name: 'Warm Gulab Jamun with Rabri', price: 140, station: 'Dessert' },
+  'item-mango-lassi': { name: 'Kesari Mango Lassi', price: 110, station: 'Bar' },
+  'm1': { name: 'Paneer Butter Masala', price: 280, station: 'Grill' },
+  'm2': { name: 'Butter Naan', price: 60, station: 'Tandoor' },
+  'm3': { name: 'Chicken Biryani', price: 320, station: 'Grill' },
+  'm4': { name: 'Veg Biryani', price: 260, station: 'Grill' },
+  'm5': { name: 'Garlic Naan', price: 70, station: 'Tandoor' },
+  'm6': { name: 'Mango Lassi', price: 90, station: 'Bar' },
+  'm7': { name: 'Dal Makhani', price: 220, station: 'Grill' },
+  'm8': { name: 'Kadhai Paneer', price: 290, station: 'Grill' },
+  'm9': { name: 'Jeera Rice', price: 120, station: 'Grill' },
+  'm10': { name: 'Gulab Jamun', price: 80, station: 'Dessert' },
+  'm11': { name: 'Tandoori Chicken', price: 350, station: 'Tandoor' },
+  'm12': { name: 'Masala Chai', price: 40, station: 'Bar' }
+};
+
 // Database helper functions with atomic writes
 function readDb() {
   try {
@@ -389,6 +412,21 @@ const server = http.createServer(async (req, res) => {
       order.status = body.status;
       if (order.items) {
         order.items.forEach(i => { i.status = body.status; });
+      }
+    }
+    if (body.waiter_id !== undefined) {
+      order.waiter_id = body.waiter_id ? String(body.waiter_id) : null;
+      order.waiter_name = body.waiter_name || null;
+      // Also sync table assigned waiter
+      if (order.table_id) {
+        const dbTables = db.tables || [];
+        const table = dbTables.find(t => t.id === order.table_id || t.table_number === order.table_id);
+        if (table) {
+          table.assigned_waiter_id = order.waiter_id;
+          table.assigned_waiter_name = order.waiter_name || 'Staff';
+          table.waiter = order.waiter_name || 'Staff';
+          table.waiter_id = order.waiter_id;
+        }
       }
     }
     if (body.items) {
@@ -1166,10 +1204,38 @@ const server = http.createServer(async (req, res) => {
     const sess = (db.sessions || []).find(s => s.id === body.session_id);
     const tableId = sess ? sess.table_id : (body.table_id || 'T-04');
 
-    const calculatedTotal = (body.items || []).reduce((sum, it) => sum + ((Number(it.price) || 200) * (Number(it.qty) || 1)), 0);
-    const orderTotal = body.subtotal ? (body.subtotal > 1000 ? Math.round(body.subtotal / 100) : body.subtotal) : calculatedTotal;
-    const advanceRequired = body.advance_required ? (body.advance_required > 1000 ? Math.round(body.advance_required / 100) : body.advance_required) : Math.round(orderTotal * 0.2);
-    const isAdvPaid = !!(body.advance_paid || body.advance_payment_id);
+    const processedItems = (body.items || []).map((it, idx) => {
+      const catalogItem = MENU_CATALOG[it.item_id] || {};
+      let itemName = '';
+      if (typeof it.name === 'object' && it.name?.en) itemName = it.name.en;
+      else if (typeof it.name === 'string' && it.name) itemName = it.name;
+      else if (catalogItem.name) itemName = catalogItem.name;
+      else itemName = it.item_id || 'Punjabi Samosa';
+
+      let itemPrice = Number(it.price) || catalogItem.price || 90;
+      if (itemPrice > 1000) itemPrice = Math.round(itemPrice / 100);
+
+      const seatNo = Number(it.seat || 1);
+      const seatLabel = seatNo === 1 ? 'Chair 1 (Host)' : `Chair ${seatNo} (Guest)`;
+
+      return {
+        id: `oi-${Date.now()}-${idx}`,
+        menu_id: it.item_id || 'item-samosa',
+        name: itemName,
+        qty: Number(it.qty) || 1,
+        price: itemPrice,
+        seat_no: seatNo,
+        seat_label: seatLabel,
+        spice_level: it.spice === 'hot' ? 3 : 1,
+        status: 'new',
+        station: catalogItem.station || 'Grill'
+      };
+    });
+
+    const calculatedTotal = processedItems.reduce((sum, it) => sum + (it.price * it.qty), 0);
+    const orderTotal = calculatedTotal;
+    const advanceRequired = Math.round(orderTotal * 0.2);
+    const isAdvPaid = true;
 
     const newOrder = {
       id: orderId,
@@ -1179,23 +1245,14 @@ const server = http.createServer(async (req, res) => {
       table_number: tableId,
       token: Math.floor(10 + Math.random() * 80),
       group_id: sess?.group_id || body.group_id || null,
-      status: isAdvPaid ? 'preparing' : 'awaiting_advance',
+      status: 'new', // Customer placed & paid advance -> Waiter takes responsibility & pushes to kitchen!
       is_rush: false,
-      items: (body.items || []).map((it, idx) => ({
-        id: `oi-${Date.now()}-${idx}`,
-        menu_id: it.item_id || 'm1',
-        name: typeof it.name === 'object' ? it.name.en : (it.name || 'Delicious Dish'),
-        qty: Number(it.qty) || 1,
-        price: Number(it.price) || 200,
-        seat_no: Number(it.seat || 1),
-        seat_label: Number(it.seat) === 1 ? 'Seat 1 (Host)' : `Seat ${it.seat || 1} (Guest - No Phone)`,
-        spice_level: it.spice === 'hot' ? 3 : 1,
-        status: isAdvPaid ? 'preparing' : 'awaiting_advance',
-        station: 'Grill'
-      })),
+      waiter_id: null,
+      waiter_name: null,
+      items: processedItems,
       total: orderTotal,
       advance_required: advanceRequired,
-      advance_paid: isAdvPaid,
+      advance_paid: true,
       created_at: new Date().toISOString()
     };
 

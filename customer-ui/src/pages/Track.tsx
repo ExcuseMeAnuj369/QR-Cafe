@@ -36,8 +36,9 @@ const TYPE_EMOJI: Record<ServiceType, string> = {
   clean: "🧹",
 };
 
-const STATUS_CLASS: Record<OrderStatus, string> = {
+const STATUS_CLASS: Record<string, string> = {
   placed: "bg-sky-500/20 text-sky-400 border border-sky-500/30",
+  new: "bg-sky-500/20 text-sky-400 border border-sky-500/30",
   preparing: "bg-amber-500/20 text-amber-400 border border-amber-500/30",
   ready: "bg-green-500/20 text-green-400 border border-green-500/30",
   served: "bg-white/10 text-muted-foreground border border-white/10",

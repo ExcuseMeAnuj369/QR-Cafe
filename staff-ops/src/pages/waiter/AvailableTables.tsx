@@ -38,8 +38,13 @@ export function AvailableTables() {
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <span className="text-2xl font-black text-accent">{t.table_number || t.id}</span>
-                  <span className="px-2.5 py-1 rounded-lg bg-green-500/15 text-green-400 text-[11px] font-bold uppercase tracking-wider">
-                    {t.status === 'free' ? 'Ready · Free' : 'Unassigned'}
+                  <span className={cn(
+                    "px-2.5 py-1 rounded-lg text-[11px] font-bold uppercase tracking-wider",
+                    t.current_session_id
+                      ? "bg-amber-500/20 text-amber-300 border border-amber-500/40 animate-pulse"
+                      : "bg-green-500/15 text-green-400"
+                  )}>
+                    {t.current_session_id ? '🔔 Diner Seated · Browsing' : (t.status === 'free' ? 'Ready · Free' : 'Unassigned')}
                   </span>
                 </div>
                 <div className="text-xs text-muted space-y-1.5 mb-5 bg-surface2/60 p-3 rounded-xl border border-line/40">
@@ -50,14 +55,25 @@ export function AvailableTables() {
                     <span className="font-semibold text-ink">Zone {t.zone || 'A'}</span>
                   </p>
                   <p className="text-[11px]">Next Order Token: <strong className="text-accent font-mono">#{t.current_token || 1}</strong></p>
+                  {t.current_session_id && (
+                    <div className="mt-2 pt-2 border-t border-amber-500/20 text-amber-300 font-medium">
+                      <span>⚡ Diner choosing chairs / browsing menu</span>
+                    </div>
+                  )}
                 </div>
               </div>
 
               <button
                 onClick={() => claimTable(t.id)}
-                className="w-full h-11 rounded-xl bg-accent hover:bg-accent/90 text-black font-extrabold text-sm btn-press flex items-center justify-center gap-1.5 shadow"
+                className={cn(
+                  "w-full h-11 rounded-xl font-extrabold text-sm btn-press flex items-center justify-center gap-1.5 shadow",
+                  t.current_session_id
+                    ? "bg-amber-400 hover:bg-amber-300 text-black shadow-amber-500/30"
+                    : "bg-accent hover:bg-accent/90 text-black"
+                )}
               >
-                <CheckCircle size={16} /> Accept & Claim Table
+                <CheckCircle size={16} />
+                {t.current_session_id ? '🙋 Take Responsibility (Claim Table)' : 'Accept & Claim Table'}
               </button>
             </div>
           ))}

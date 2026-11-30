@@ -1,10 +1,10 @@
 import { useState } from 'react';
-import { useApp } from '../../hooks/useApp';
+import { useApp, API_BASE } from '../../hooks/useApp';
 import { cn, formatCurrency, formatElapsed } from '../../utils/cn';
 import { Search, CheckCircle2, Clock, Plus, Users, UtensilsCrossed, XCircle, AlertTriangle } from 'lucide-react';
 
 export function MyOrders() {
-  const { orders, tables, user, updateOrderStatus, addOrderItem, cancelOrderItem, menu } = useApp();
+  const { orders, tables, user, updateOrderStatus, addOrderItem, cancelOrderItem, menu, claimTable, addToast } = useApp();
   const [filter, setFilter] = useState<'active' | 'served' | 'all'>('active');
   const [search, setSearch] = useState('');
   const [addModal, setAddModal] = useState<{ tableId: string; orderId: string } | null>(null);
@@ -17,6 +17,26 @@ export function MyOrders() {
   const [voidReason, setVoidReason] = useState('Customer cancelled / left due to rush');
 
   if (!user) return null;
+
+  // Orders that are newly placed and not yet assigned to any waiter
+  const unassignedOrders = orders.filter(o =>
+    (!o.waiter_id || o.waiter_id === 'unassigned') && ['new', 'awaiting_advance', 'awaiting_dispatch', 'preparing', 'ready'].includes(o.status)
+  );
+
+  const handleClaimResponsibility = async (orderId: string, tableId: string) => {
+    try {
+      await fetch(`${API_BASE}/orders/${orderId}`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ waiter_id: user.id, waiter_name: user.name })
+      });
+      claimTable(tableId);
+      addToast('success', `You have taken responsibility for Table ${tableId}!`);
+    } catch {
+      claimTable(tableId);
+      addToast('info', `Assigned Table ${tableId} to you`);
+    }
+  };
 
   const myOrders = orders.filter(o => {
     if (o.waiter_id && String(o.waiter_id) === String(user.id)) return true;
@@ -63,6 +83,58 @@ export function MyOrders() {
           </div>
         </div>
       </div>
+
+      {/* Unassigned Incoming Orders Needing Waiter Responsibility */}
+      {unassignedOrders.length > 0 && (
+        <div className="mb-6 p-4 rounded-2xl bg-amber-500/10 border-2 border-amber-500/30 shadow-lg">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div className="flex items-center gap-2">
+              <span className="relative flex h-3 w-3">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75" />
+                <span className="relative inline-flex h-3 w-3 rounded-full bg-amber-500" />
+              </span>
+              <h2 className="font-extrabold text-base text-amber-300">
+                Incoming Orders Awaiting Waiter Responsibility ({unassignedOrders.length})
+              </h2>
+            </div>
+            <span className="text-xs text-muted">Customer placed order with advance. Take responsibility to manage table & dispatch to kitchen.</span>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+            {unassignedOrders.map(uOrder => (
+              <div key={uOrder.id} className="p-3.5 rounded-xl bg-surface border border-amber-500/30 flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center justify-between mb-2">
+                    <span className="text-xl font-black text-amber-400">{uOrder.table_number || uOrder.table_id}</span>
+                    <span className="px-2 py-0.5 rounded text-[11px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40">
+                      Token #{uOrder.token} · Advance Paid
+                    </span>
+                  </div>
+                  <div className="text-xs text-muted space-y-1 mb-3 bg-surface2/60 p-2.5 rounded-lg border border-line/40">
+                    {uOrder.items.map(it => (
+                      <p key={it.id} className="flex justify-between items-center">
+                        <span className="font-semibold text-ink">{it.name} × {it.qty}</span>
+                        <span className="text-[11px] text-amber-300 bg-amber-500/10 px-1.5 py-0.5 rounded">{it.seat_label || `Chair ${it.seat_no}`}</span>
+                      </p>
+                    ))}
+                    <div className="pt-1.5 mt-1 border-t border-line/40 flex justify-between font-bold text-ink">
+                      <span>Total</span>
+                      <span>{formatCurrency(uOrder.total)}</span>
+                    </div>
+                  </div>
+                </div>
+
+                <button
+                  onClick={() => handleClaimResponsibility(uOrder.id, uOrder.table_id)}
+                  className="w-full h-10 rounded-xl bg-amber-400 hover:bg-amber-300 text-black font-extrabold text-xs flex items-center justify-center gap-1.5 btn-press shadow"
+                >
+                  <span>🙋 Take Responsibility (Assign to Me)</span>
+                </button>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
 
       {/* Filters + Search */}
       <div className="flex flex-wrap items-center gap-3 mb-6">
@@ -247,11 +319,19 @@ export function MyOrders() {
                   </button>
                 )}
 
-                {/* 2. Kitchen marked ready: Waiter picks up and delivers */}
+                {/* 2. Kitchen cooking: Waiter only views status, cannot mark ready */}
+                {isPreparing && (
+                  <div className="flex-1 h-11 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-300 font-bold text-xs flex items-center justify-center gap-2">
+                    <span className="text-base animate-pulse">🍳</span>
+                    <span>Cooking in Kitchen (Waiting for Kitchen Ready)</span>
+                  </div>
+                )}
+
+                {/* 3. Kitchen marked ready: Waiter picks up and delivers */}
                 {isReady && (
                   <button
                     onClick={() => updateOrderStatus(order.id, 'served')}
-                    className="flex-1 h-11 rounded-xl bg-green-500 hover:bg-green-400 text-black font-extrabold text-sm btn-press flex items-center justify-center gap-2 shadow-lg"
+                    className="flex-1 h-11 rounded-xl bg-green-500 hover:bg-green-400 text-black font-extrabold text-sm btn-press flex items-center justify-center gap-2 shadow-lg animate-pulse"
                   >
                     <CheckCircle2 size={18} /> Pick Up & Serve ✓
                   </button>

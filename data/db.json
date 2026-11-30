@@ -211,7 +211,7 @@
       "status": "free",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": "—",
+      "waiter": null,
       "waiter_id": null,
       "current_session_id": null,
       "current_token": 42,
@@ -253,7 +253,7 @@
       "status": "free",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": "—",
+      "waiter": null,
       "waiter_id": null,
       "current_session_id": null,
       "current_token": 43,
@@ -285,7 +285,7 @@
       "status": "free",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": "—",
+      "waiter": null,
       "waiter_id": null,
       "current_session_id": null,
       "current_token": 31,
@@ -337,7 +337,7 @@
       "status": "free",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": "—",
+      "waiter": null,
       "waiter_id": null,
       "current_session_id": null,
       "current_token": 45,
@@ -379,7 +379,7 @@
       "status": "free",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": "—",
+      "waiter": null,
       "waiter_id": null,
       "current_session_id": null,
       "current_token": 35,
@@ -421,7 +421,7 @@
       "status": "free",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": "—",
+      "waiter": null,
       "waiter_id": null,
       "current_session_id": null,
       "current_token": 46,
@@ -483,7 +483,7 @@
       "status": "free",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": "—",
+      "waiter": null,
       "waiter_id": null,
       "current_session_id": null,
       "current_token": 48,
@@ -525,7 +525,7 @@
       "status": "free",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": "—",
+      "waiter": null,
       "waiter_id": null,
       "current_session_id": null,
       "current_token": 28,
@@ -567,7 +567,7 @@
       "status": "free",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": "—",
+      "waiter": null,
       "waiter_id": null,
       "current_session_id": null,
       "current_token": 49,
@@ -619,7 +619,7 @@
       "status": "free",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": "—",
+      "waiter": null,
       "waiter_id": null,
       "current_session_id": null,
       "current_token": 20,
@@ -661,7 +661,7 @@
       "status": "free",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": "—",
+      "waiter": null,
       "waiter_id": null,
       "current_session_id": null,
       "current_token": 15,
@@ -693,7 +693,7 @@
       "status": "free",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": "—",
+      "waiter": null,
       "waiter_id": null,
       "current_session_id": null,
       "current_token": 12,
@@ -885,227 +885,7 @@
     "expectedCash": 12450,
     "actualDrawerCash": 12380
   },
-  "bills": [
-    {
-      "id": "b-1048",
-      "table_id": "T-02",
-      "table_number": "T-02",
-      "token": 42,
-      "customer_name": "Dr. Shalini Roy",
-      "customer_phone": "9876543210",
-      "items": [
-        {
-          "name": "Paneer Butter Masala",
-          "qty": 1,
-          "price": 320
-        },
-        {
-          "name": "Butter Naan",
-          "qty": 3,
-          "price": 50
-        },
-        {
-          "name": "Jeera Rice",
-          "qty": 1,
-          "price": 160
-        },
-        {
-          "name": "Sweet Lassi",
-          "qty": 2,
-          "price": 90
-        }
-      ],
-      "subtotal": 810,
-      "discount": 50,
-      "discount_reason": "Regular Doctor Loyalty Discount",
-      "cgst": 19,
-      "sgst": 19,
-      "total": 798,
-      "status": "paid",
-      "method": "upi",
-      "upi_ref": "UPI/GPAY/98234410291",
-      "receipt_code": "RCP-20261031-0048",
-      "verify_code": "XK7M2P",
-      "cashier_name": "Rahul Verma (Cashier)",
-      "waiter_name": "Priya Sharma (Waiter)",
-      "paid_at": "2026-10-31T10:12:19.787Z",
-      "created_at": "2026-10-31T09:45:19.787Z"
-    },
-    {
-      "id": "b-1047",
-      "table_id": "T-01",
-      "table_number": "T-01",
-      "token": 37,
-      "customer_name": "Vikram Malhotra",
-      "customer_phone": "9845012345",
-      "items": [
-        {
-          "name": "Butter Chicken (Boneless)",
-          "qty": 1,
-          "price": 380
-        },
-        {
-          "name": "Garlic Naan",
-          "qty": 4,
-          "price": 65
-        },
-        {
-          "name": "Chicken Dum Biryani",
-          "qty": 1,
-          "price": 340
-        }
-      ],
-      "subtotal": 980,
-      "discount": 0,
-      "discount_reason": "",
-      "cgst": 24.5,
-      "sgst": 24.5,
-      "total": 1029,
-      "status": "paid",
-      "method": "card",
-      "card_brand": "HDFC Visa Platinum (EDC #419)",
-      "receipt_code": "RCP-20261031-0047",
-      "verify_code": "VL94KQ",
-      "cashier_name": "Rahul Verma (Cashier)",
-      "waiter_name": "Priya Sharma (Waiter)",
-      "paid_at": "2026-10-31T09:58:19.787Z",
-      "created_at": "2026-10-31T09:25:19.787Z"
-    },
-    {
-      "id": "b-1046",
-      "table_id": "T-05",
-      "table_number": "T-05",
-      "token": 31,
-      "customer_name": "Amitabh & Family",
-      "customer_phone": "9820054321",
-      "items": [
-        {
-          "name": "Dal Makhani Slow-Cooked",
-          "qty": 1,
-          "price": 280
-        },
-        {
-          "name": "Tandoori Roti",
-          "qty": 6,
-          "price": 35
-        },
-        {
-          "name": "Paneer Tikka (6 Pcs)",
-          "qty": 1,
-          "price": 290
-        },
-        {
-          "name": "Gulab Jamun (2 Pcs)",
-          "qty": 2,
-          "price": 90
-        }
-      ],
-      "subtotal": 950,
-      "discount": 95,
-      "discount_reason": "Family Day 10% Special",
-      "cgst": 21.38,
-      "sgst": 21.38,
-      "total": 898,
-      "status": "paid",
-      "method": "cash",
-      "tendered": 1000,
-      "change_returned": 102,
-      "receipt_code": "RCP-20261031-0046",
-      "verify_code": "MJ38PL",
-      "cashier_name": "Rahul Verma (Cashier)",
-      "waiter_name": "Sneha Patel (Waiter)",
-      "paid_at": "2026-10-31T09:39:19.787Z",
-      "created_at": "2026-10-31T09:10:19.787Z"
-    },
-    {
-      "id": "b-1045",
-      "table_id": "T-08",
-      "table_number": "T-08",
-      "token": 29,
-      "customer_name": "Corporate Lunch (Infosys)",
-      "customer_phone": "9988776655",
-      "items": [
-        {
-          "name": "Mutton Rogan Josh",
-          "qty": 2,
-          "price": 440
-        },
-        {
-          "name": "Kashmiri Pulao",
-          "qty": 2,
-          "price": 240
-        },
-        {
-          "name": "Butter Naan",
-          "qty": 8,
-          "price": 50
-        },
-        {
-          "name": "Fresh Lime Soda",
-          "qty": 4,
-          "price": 70
-        }
-      ],
-      "subtotal": 2040,
-      "discount": 306,
-      "discount_reason": "Corporate 15% Pre-Approved",
-      "cgst": 43.35,
-      "sgst": 43.35,
-      "total": 1821,
-      "status": "paid",
-      "method": "split",
-      "split_details": {
-        "cash": 821,
-        "upi": 1000
-      },
-      "receipt_code": "RCP-20261031-0045",
-      "verify_code": "CR88NN",
-      "cashier_name": "Rahul Verma (Cashier)",
-      "waiter_name": "Rohan Gupta (Waiter)",
-      "paid_at": "2026-10-31T09:16:19.787Z",
-      "created_at": "2026-10-31T08:45:19.787Z"
-    },
-    {
-      "id": "b-1044",
-      "table_id": "T-03",
-      "table_number": "T-03",
-      "token": 25,
-      "customer_name": "Rajeev Singhania",
-      "customer_phone": "9811223344",
-      "items": [
-        {
-          "name": "Chicken Biryani Handi",
-          "qty": 1,
-          "price": 360
-        },
-        {
-          "name": "Mirchi Ka Salan",
-          "qty": 1,
-          "price": 120
-        },
-        {
-          "name": "Raita",
-          "qty": 1,
-          "price": 60
-        }
-      ],
-      "subtotal": 540,
-      "discount": 0,
-      "discount_reason": "",
-      "cgst": 13.5,
-      "sgst": 13.5,
-      "total": 567,
-      "status": "paid",
-      "method": "upi",
-      "upi_ref": "UPI/PHONEPE/781190245",
-      "receipt_code": "RCP-20261031-0044",
-      "verify_code": "RS77TT",
-      "cashier_name": "Rahul Verma (Cashier)",
-      "waiter_name": "Sneha Patel (Waiter)",
-      "paid_at": "2026-10-31T08:55:19.787Z",
-      "created_at": "2026-10-31T08:30:19.787Z"
-    }
-  ],
+  "bills": [],
   "pettyCash": [
     {
       "id": "pc-1793440629981",
@@ -1185,5 +965,6 @@
       "limitRequired": "Manager"
     }
   ],
-  "sessions": []
+  "sessions": [],
+  "service_requests": []
 }
