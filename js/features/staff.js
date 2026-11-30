@@ -1098,7 +1098,6 @@ async function handleDateAttendanceSubmit(e, staffId, dateStr) {
   openStaffProfileModal(staffId);
   switchStaffModalTab(staffId, 'attendance');
 }
-}
 
 async function handleSaveStaffProfile(e, staffId) {
   e.preventDefault();

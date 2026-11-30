@@ -199,7 +199,1375 @@
       "zone": "C"
     }
   ],
-  "orders": [],
+  "orders": [
+    {
+      "id": "ORD-5809",
+      "kot_number": "KOT-31",
+      "session_id": "ses-T-09-mx3eotd4-c44m",
+      "table_id": "T-09",
+      "table_number": "T-09",
+      "token": 52,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051498158-0",
+          "item_id": "item-paneer-tikka",
+          "menu_id": "item-paneer-tikka",
+          "name": {
+            "en": "Tandoori Paneer Tikka",
+            "hi": "तंदूरी पनीर टिक्का",
+            "mr": "तंदुरी पनीर टिक्का"
+          },
+          "qty": 1,
+          "price": 28000,
+          "line_total": 28000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Tandoor",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 28000,
+      "total": 29400,
+      "advance_required": 5880,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:11:38.158Z"
+    },
+    {
+      "id": "ORD-8830",
+      "kot_number": "KOT-30",
+      "session_id": "ses-T-07-mx3eotca",
+      "table_id": "T-07",
+      "table_number": "T-07",
+      "token": 48,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051498122-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:11:38.122Z"
+    },
+    {
+      "id": "ORD-6837",
+      "kot_number": "KOT-29",
+      "session_id": "ses-T-05-mx3eotak-lcec",
+      "table_id": "T-05",
+      "table_number": "T-05",
+      "token": 40,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051498063-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:11:38.063Z"
+    },
+    {
+      "id": "ORD-2927",
+      "kot_number": "KOT-28",
+      "session_id": "ses-T-04-mx3eota5",
+      "table_id": "T-04",
+      "table_number": "T-04",
+      "token": 45,
+      "group_id": null,
+      "status": "cancelled",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051498045-0",
+          "item_id": "item-paneer-tikka",
+          "menu_id": "item-paneer-tikka",
+          "name": {
+            "en": "Tandoori Paneer Tikka",
+            "hi": "तंदूरी पनीर टिक्का",
+            "mr": "तंदुरी पनीर टिक्का"
+          },
+          "qty": 1,
+          "price": 28000,
+          "line_total": 28000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Tandoor",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "cancelled"
+        }
+      ],
+      "subtotal": 0,
+      "total": 0,
+      "advance_required": 5880,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:11:38.045Z"
+    },
+    {
+      "id": "ORD-7403",
+      "kot_number": "KOT-27",
+      "session_id": "ses-T-03-mx3eot9w",
+      "table_id": "T-03",
+      "table_number": "T-03",
+      "token": 31,
+      "group_id": null,
+      "status": "cancelled",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051498036-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "cancelled"
+        }
+      ],
+      "subtotal": 0,
+      "total": 0,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": "2001",
+      "waiter_name": "Amit",
+      "created_at": "2026-11-30T15:11:38.036Z"
+    },
+    {
+      "id": "ORD-3779",
+      "kot_number": "KOT-26",
+      "session_id": "ses-T-03-mx3eot9o",
+      "table_id": "T-03",
+      "table_number": "T-03",
+      "token": 31,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051498028-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": "2001",
+      "waiter_name": "Amit",
+      "created_at": "2026-11-30T15:11:38.028Z"
+    },
+    {
+      "id": "ORD-1933",
+      "kot_number": "KOT-25",
+      "session_id": "ses-T-02-mx3eot90",
+      "table_id": "T-02",
+      "table_number": "T-02",
+      "token": 43,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051498004-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 1890,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:11:38.004Z",
+      "advance_txn_id": "TXN-1"
+    },
+    {
+      "id": "ORD-4670",
+      "kot_number": "KOT-24",
+      "session_id": "ses-T-02-mx3eot8v",
+      "table_id": "T-02",
+      "table_number": "T-02",
+      "token": 43,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051497999-0",
+          "item_id": "item-paneer-tikka",
+          "menu_id": "item-paneer-tikka",
+          "name": {
+            "en": "Tandoori Paneer Tikka",
+            "hi": "तंदूरी पनीर टिक्का",
+            "mr": "तंदुरी पनीर टिक्का"
+          },
+          "qty": 1,
+          "price": 28000,
+          "line_total": 28000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Tandoor",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 28000,
+      "total": 29400,
+      "advance_required": 5880,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:11:37.999Z"
+    },
+    {
+      "id": "ORD-1242",
+      "kot_number": "KOT-23",
+      "session_id": "ses-T-02-mx3eot8p",
+      "table_id": "T-02",
+      "table_number": "T-02",
+      "token": 43,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051497993-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": "idem-1796051498002",
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:11:37.993Z"
+    },
+    {
+      "id": "ORD-4506",
+      "kot_number": "KOT-22",
+      "session_id": "ses-T-02-mx3eot8l",
+      "table_id": "T-02",
+      "table_number": "T-02",
+      "token": 43,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051497989-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:11:37.989Z"
+    },
+    {
+      "id": "ORD-3358",
+      "kot_number": "KOT-21",
+      "session_id": "ses-T-09-mx3enit2-l20o",
+      "table_id": "T-09",
+      "table_number": "T-09",
+      "token": 51,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051437821-0",
+          "item_id": "item-paneer-tikka",
+          "menu_id": "item-paneer-tikka",
+          "name": {
+            "en": "Tandoori Paneer Tikka",
+            "hi": "तंदूरी पनीर टिक्का",
+            "mr": "तंदुरी पनीर टिक्का"
+          },
+          "qty": 1,
+          "price": 28000,
+          "line_total": 28000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Tandoor",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 28000,
+      "total": 29400,
+      "advance_required": 5880,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:10:37.821Z"
+    },
+    {
+      "id": "ORD-7725",
+      "kot_number": "KOT-20",
+      "session_id": "ses-T-07-mx3enis4",
+      "table_id": "T-07",
+      "table_number": "T-07",
+      "token": 48,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051437780-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:10:37.780Z"
+    },
+    {
+      "id": "ORD-4866",
+      "kot_number": "KOT-19",
+      "session_id": "ses-T-05-mx3eniqx-souk",
+      "table_id": "T-05",
+      "table_number": "T-05",
+      "token": 38,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051437740-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:10:37.740Z"
+    },
+    {
+      "id": "ORD-4854",
+      "kot_number": "KOT-18",
+      "session_id": "ses-T-04-mx3eniqm",
+      "table_id": "T-04",
+      "table_number": "T-04",
+      "token": 45,
+      "group_id": null,
+      "status": "cancelled",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051437726-0",
+          "item_id": "item-paneer-tikka",
+          "menu_id": "item-paneer-tikka",
+          "name": {
+            "en": "Tandoori Paneer Tikka",
+            "hi": "तंदूरी पनीर टिक्का",
+            "mr": "तंदुरी पनीर टिक्का"
+          },
+          "qty": 1,
+          "price": 28000,
+          "line_total": 28000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Tandoor",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "cancelled"
+        }
+      ],
+      "subtotal": 0,
+      "total": 0,
+      "advance_required": 5880,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:10:37.726Z"
+    },
+    {
+      "id": "ORD-6803",
+      "kot_number": "KOT-17",
+      "session_id": "ses-T-03-mx3eniqg",
+      "table_id": "T-03",
+      "table_number": "T-03",
+      "token": 31,
+      "group_id": null,
+      "status": "cancelled",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051437720-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "cancelled"
+        }
+      ],
+      "subtotal": 0,
+      "total": 0,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": "2001",
+      "waiter_name": "Amit",
+      "created_at": "2026-11-30T15:10:37.720Z"
+    },
+    {
+      "id": "ORD-6095",
+      "kot_number": "KOT-16",
+      "session_id": "ses-T-03-mx3eniqa",
+      "table_id": "T-03",
+      "table_number": "T-03",
+      "token": 31,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051437714-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": "2001",
+      "waiter_name": "Amit",
+      "created_at": "2026-11-30T15:10:37.714Z"
+    },
+    {
+      "id": "ORD-7098",
+      "kot_number": "KOT-15",
+      "session_id": "ses-T-02-mx3enipu",
+      "table_id": "T-02",
+      "table_number": "T-02",
+      "token": 43,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051437698-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 1890,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:10:37.698Z",
+      "advance_txn_id": "TXN-1"
+    },
+    {
+      "id": "ORD-1708",
+      "kot_number": "KOT-14",
+      "session_id": "ses-T-02-mx3enipp",
+      "table_id": "T-02",
+      "table_number": "T-02",
+      "token": 43,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051437693-0",
+          "item_id": "item-paneer-tikka",
+          "menu_id": "item-paneer-tikka",
+          "name": {
+            "en": "Tandoori Paneer Tikka",
+            "hi": "तंदूरी पनीर टिक्का",
+            "mr": "तंदुरी पनीर टिक्का"
+          },
+          "qty": 1,
+          "price": 28000,
+          "line_total": 28000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Tandoor",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 28000,
+      "total": 29400,
+      "advance_required": 5880,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:10:37.693Z"
+    },
+    {
+      "id": "ORD-2281",
+      "kot_number": "KOT-13",
+      "session_id": "ses-T-02-mx3enipi",
+      "table_id": "T-02",
+      "table_number": "T-02",
+      "token": 43,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051437686-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": "idem-1796051437696",
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:10:37.686Z"
+    },
+    {
+      "id": "ORD-2036",
+      "kot_number": "KOT-12",
+      "session_id": "ses-T-02-mx3enipg",
+      "table_id": "T-02",
+      "table_number": "T-02",
+      "token": 43,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051437684-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:10:37.684Z"
+    },
+    {
+      "id": "ORD-9019",
+      "kot_number": "KOT-11",
+      "session_id": "ses-T-05-mx3ejw7k",
+      "table_id": "T-05",
+      "table_number": "T-05",
+      "token": 36,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051268560-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:07:48.560Z"
+    },
+    {
+      "id": "ORD-9230",
+      "kot_number": "KOT-10",
+      "session_id": "ses-T-09-mx3ei8g2-khrm",
+      "table_id": "T-09",
+      "table_number": "T-09",
+      "token": 50,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051191112-0",
+          "item_id": "item-paneer-tikka",
+          "menu_id": "item-paneer-tikka",
+          "name": {
+            "en": "Tandoori Paneer Tikka",
+            "hi": "तंदूरी पनीर टिक्का",
+            "mr": "तंदुरी पनीर टिक्का"
+          },
+          "qty": 1,
+          "price": 28000,
+          "line_total": 28000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Tandoor",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 28000,
+      "total": 29400,
+      "advance_required": 5880,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:06:31.112Z"
+    },
+    {
+      "id": "ORD-3110",
+      "kot_number": "KOT-09",
+      "session_id": "ses-T-07-mx3ei8fb",
+      "table_id": "T-07",
+      "table_number": "T-07",
+      "token": 48,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051191079-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:06:31.079Z"
+    },
+    {
+      "id": "ORD-9513",
+      "kot_number": "KOT-08",
+      "session_id": "ses-T-05-mx3ei8e2-w05o",
+      "table_id": "T-05",
+      "table_number": "T-05",
+      "token": 35,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051191036-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:06:31.036Z"
+    },
+    {
+      "id": "ORD-2442",
+      "kot_number": "KOT-07",
+      "session_id": "ses-T-04-mx3ei8ds",
+      "table_id": "T-04",
+      "table_number": "T-04",
+      "token": 45,
+      "group_id": null,
+      "status": "cancelled",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051191024-0",
+          "item_id": "item-paneer-tikka",
+          "menu_id": "item-paneer-tikka",
+          "name": {
+            "en": "Tandoori Paneer Tikka",
+            "hi": "तंदूरी पनीर टिक्का",
+            "mr": "तंदुरी पनीर टिक्का"
+          },
+          "qty": 1,
+          "price": 28000,
+          "line_total": 28000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Tandoor",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "cancelled"
+        }
+      ],
+      "subtotal": 0,
+      "total": 0,
+      "advance_required": 5880,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:06:31.024Z"
+    },
+    {
+      "id": "ORD-8778",
+      "kot_number": "KOT-06",
+      "session_id": "ses-T-03-mx3ei8dn",
+      "table_id": "T-03",
+      "table_number": "T-03",
+      "token": 31,
+      "group_id": null,
+      "status": "cancelled",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051191019-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "cancelled"
+        }
+      ],
+      "subtotal": 0,
+      "total": 0,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": "2001",
+      "waiter_name": "Amit",
+      "created_at": "2026-11-30T15:06:31.019Z"
+    },
+    {
+      "id": "ORD-2062",
+      "kot_number": "KOT-05",
+      "session_id": "ses-T-03-mx3ei8di",
+      "table_id": "T-03",
+      "table_number": "T-03",
+      "token": 31,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051191014-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": "2001",
+      "waiter_name": "Amit",
+      "created_at": "2026-11-30T15:06:31.014Z"
+    },
+    {
+      "id": "ORD-2780",
+      "kot_number": "KOT-04",
+      "session_id": "ses-T-02-mx3ei8d5",
+      "table_id": "T-02",
+      "table_number": "T-02",
+      "token": 43,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051191001-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 1890,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:06:31.001Z",
+      "advance_txn_id": "TXN-1"
+    },
+    {
+      "id": "ORD-8845",
+      "kot_number": "KOT-03",
+      "session_id": "ses-T-02-mx3ei8d0",
+      "table_id": "T-02",
+      "table_number": "T-02",
+      "token": 43,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051190996-0",
+          "item_id": "item-paneer-tikka",
+          "menu_id": "item-paneer-tikka",
+          "name": {
+            "en": "Tandoori Paneer Tikka",
+            "hi": "तंदूरी पनीर टिक्का",
+            "mr": "तंदुरी पनीर टिक्का"
+          },
+          "qty": 1,
+          "price": 28000,
+          "line_total": 28000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Tandoor",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 28000,
+      "total": 29400,
+      "advance_required": 5880,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:06:30.996Z"
+    },
+    {
+      "id": "ORD-3717",
+      "kot_number": "KOT-02",
+      "session_id": "ses-T-02-mx3ei8cu",
+      "table_id": "T-02",
+      "table_number": "T-02",
+      "token": 43,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051190990-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": "idem-1796051190998",
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:06:30.990Z"
+    },
+    {
+      "id": "ORD-8275",
+      "kot_number": "KOT-01",
+      "session_id": "ses-T-02-mx3ei8cr",
+      "table_id": "T-02",
+      "table_number": "T-02",
+      "token": 43,
+      "group_id": null,
+      "status": "new",
+      "is_rush": false,
+      "items": [
+        {
+          "id": "oi-1796051190987-0",
+          "item_id": "item-samosa",
+          "menu_id": "item-samosa",
+          "name": {
+            "en": "Crispy Punjabi Samosas (2 pcs)",
+            "hi": "पंजाबी समोसे (2 पीस)",
+            "mr": "पंजाबी समोसे (2 नग)"
+          },
+          "qty": 1,
+          "price": 9000,
+          "line_total": 9000,
+          "seat_no": 1,
+          "seat": 1,
+          "seat_label": "Chair 1 (Host)",
+          "station": "Grill",
+          "spice": null,
+          "spice_level": 1,
+          "addons": [],
+          "notes": null,
+          "status": "new"
+        }
+      ],
+      "subtotal": 9000,
+      "total": 9450,
+      "advance_required": 1890,
+      "advance_paid": 0,
+      "advance_payment_id": null,
+      "idempotency_key": null,
+      "waiter_id": null,
+      "waiter_name": null,
+      "created_at": "2026-11-30T15:06:30.987Z"
+    }
+  ],
   "requests": [],
   "tables": [
     {
@@ -208,39 +1576,47 @@
       "max_seats": 4,
       "capacity": 4,
       "zone": "A",
-      "status": "free",
+      "status": "occupied",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": null,
+      "waiter": "—",
       "waiter_id": null,
-      "current_session_id": null,
-      "current_token": 42,
+      "current_session_id": "ses-T-01-mx3eot8c-djtr",
+      "current_token": 43,
       "timeSeated": null,
       "covers": 0,
       "billAmount": 0,
-      "group_id": null,
+      "group_id": "GRP-4812",
       "orderItems": [],
       "linked_tables": [],
       "seats": [
         {
           "seat_no": 1,
-          "label": "Chair 1",
-          "phone_active": false
+          "label": "Chair 1: Host",
+          "phone_active": true,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 2,
           "label": "Chair 2",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 3,
           "label": "Chair 3",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 4,
           "label": "Chair 4",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         }
       ]
     },
@@ -250,24 +1626,37 @@
       "max_seats": 2,
       "capacity": 2,
       "zone": "A",
-      "status": "free",
+      "status": "occupied",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
       "waiter": null,
       "waiter_id": null,
-      "current_session_id": null,
+      "current_session_id": "ses-T-02-mx2vvend",
       "current_token": 43,
       "timeSeated": null,
       "covers": 0,
-      "billAmount": 0,
+      "billAmount": 1732.5,
       "group_id": null,
-      "orderItems": [],
+      "orderItems": [
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Tandoori Paneer Tikka",
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Tandoori Paneer Tikka",
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Tandoori Paneer Tikka",
+        "Crispy Punjabi Samosas (2 pcs)"
+      ],
       "linked_tables": [],
       "seats": [
         {
           "seat_no": 1,
-          "label": "Chair 1",
-          "phone_active": false
+          "label": "Chair 1 (Host)",
+          "phone_active": true
         },
         {
           "seat_no": 2,
@@ -282,18 +1671,25 @@
       "max_seats": 6,
       "capacity": 6,
       "zone": "A",
-      "status": "free",
-      "assigned_waiter_id": null,
-      "assigned_waiter_name": null,
-      "waiter": null,
-      "waiter_id": null,
+      "status": "occupied",
+      "assigned_waiter_id": "2001",
+      "assigned_waiter_name": "Amit",
+      "waiter": "Amit",
+      "waiter_id": "2001",
       "current_session_id": null,
       "current_token": 31,
       "timeSeated": null,
       "covers": 0,
-      "billAmount": 0,
+      "billAmount": 297,
       "group_id": null,
-      "orderItems": [],
+      "orderItems": [
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Crispy Punjabi Samosas (2 pcs)"
+      ],
       "linked_tables": [],
       "seats": [
         {
@@ -334,7 +1730,7 @@
       "max_seats": 4,
       "capacity": 4,
       "zone": "B",
-      "status": "free",
+      "status": "occupied",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
       "waiter": null,
@@ -343,9 +1739,13 @@
       "current_token": 45,
       "timeSeated": null,
       "covers": 0,
-      "billAmount": 0,
+      "billAmount": 42,
       "group_id": null,
-      "orderItems": [],
+      "orderItems": [
+        "Tandoori Paneer Tikka",
+        "Tandoori Paneer Tikka",
+        "Tandoori Paneer Tikka"
+      ],
       "linked_tables": [],
       "seats": [
         {
@@ -376,13 +1776,13 @@
       "max_seats": 4,
       "capacity": 4,
       "zone": "B",
-      "status": "free",
+      "status": "occupied",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": null,
+      "waiter": "—",
       "waiter_id": null,
-      "current_session_id": null,
-      "current_token": 35,
+      "current_session_id": "ses-T-05-mx3eotau-h89u",
+      "current_token": 41,
       "timeSeated": null,
       "covers": 0,
       "billAmount": 0,
@@ -392,23 +1792,31 @@
       "seats": [
         {
           "seat_no": 1,
-          "label": "Chair 1",
-          "phone_active": false
+          "label": "Chair 1: Host",
+          "phone_active": true,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 2,
           "label": "Chair 2",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 3,
           "label": "Chair 3",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 4,
           "label": "Chair 4",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         }
       ]
     },
@@ -418,13 +1826,13 @@
       "max_seats": 8,
       "capacity": 8,
       "zone": "B",
-      "status": "free",
+      "status": "occupied",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": null,
+      "waiter": "—",
       "waiter_id": null,
-      "current_session_id": null,
-      "current_token": 46,
+      "current_session_id": "ses-T-06-mx3eotc3-z6bc",
+      "current_token": 47,
       "timeSeated": null,
       "covers": 0,
       "billAmount": 0,
@@ -434,43 +1842,59 @@
       "seats": [
         {
           "seat_no": 1,
-          "label": "Chair 1",
-          "phone_active": false
+          "label": "Chair 1: Host",
+          "phone_active": true,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 2,
           "label": "Chair 2",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 3,
           "label": "Chair 3",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 4,
           "label": "Chair 4",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 5,
           "label": "Chair 5",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 6,
           "label": "Chair 6",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 7,
           "label": "Chair 7",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 8,
           "label": "Chair 8",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         }
       ]
     },
@@ -480,7 +1904,7 @@
       "max_seats": 4,
       "capacity": 4,
       "zone": "C",
-      "status": "free",
+      "status": "occupied",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
       "waiter": null,
@@ -489,9 +1913,13 @@
       "current_token": 48,
       "timeSeated": null,
       "covers": 0,
-      "billAmount": 0,
+      "billAmount": 283.5,
       "group_id": null,
-      "orderItems": [],
+      "orderItems": [
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Crispy Punjabi Samosas (2 pcs)",
+        "Crispy Punjabi Samosas (2 pcs)"
+      ],
       "linked_tables": [],
       "seats": [
         {
@@ -564,49 +1992,63 @@
       "max_seats": 6,
       "capacity": 6,
       "zone": "C",
-      "status": "free",
+      "status": "occupied",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": null,
+      "waiter": "—",
       "waiter_id": null,
-      "current_session_id": null,
-      "current_token": 49,
+      "current_session_id": "ses-T-09-mx3eotd7-73r0",
+      "current_token": 52,
       "timeSeated": null,
       "covers": 0,
-      "billAmount": 0,
+      "billAmount": 294,
       "group_id": null,
-      "orderItems": [],
+      "orderItems": [
+        "Tandoori Paneer Tikka"
+      ],
       "linked_tables": [],
       "seats": [
         {
           "seat_no": 1,
-          "label": "Chair 1",
-          "phone_active": false
+          "label": "Chair 1: Host",
+          "phone_active": true,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 2,
-          "label": "Chair 2",
-          "phone_active": false
+          "label": "Chair 2: Active Diner",
+          "phone_active": true,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 3,
           "label": "Chair 3",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 4,
           "label": "Chair 4",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 5,
           "label": "Chair 5",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 6,
           "label": "Chair 6",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         }
       ]
     },
@@ -616,13 +2058,13 @@
       "max_seats": 4,
       "capacity": 4,
       "zone": "D",
-      "status": "free",
+      "status": "occupied",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": null,
+      "waiter": "—",
       "waiter_id": null,
-      "current_session_id": null,
-      "current_token": 20,
+      "current_session_id": "ses-T-10-mx3eotdt-deyn",
+      "current_token": 23,
       "timeSeated": null,
       "covers": 0,
       "billAmount": 0,
@@ -632,23 +2074,31 @@
       "seats": [
         {
           "seat_no": 1,
-          "label": "Chair 1",
-          "phone_active": false
+          "label": "Chair 1: Host",
+          "phone_active": true,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 2,
-          "label": "Chair 2",
-          "phone_active": false
+          "label": "Chair 2: Active Diner",
+          "phone_active": true,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 3,
           "label": "Chair 3",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 4,
           "label": "Chair 4",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         }
       ]
     },
@@ -661,7 +2111,43 @@
       "status": "free",
       "assigned_waiter_id": null,
       "assigned_waiter_name": null,
-      "waiter": null,
+      "waiter": "—",
+      "waiter_id": null,
+      "current_session_id": null,
+      "current_token": 18,
+      "timeSeated": null,
+      "covers": 0,
+      "billAmount": 0,
+      "group_id": null,
+      "orderItems": [],
+      "linked_tables": [],
+      "seats": [
+        {
+          "seat_no": 1,
+          "label": "Chair 1",
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
+        },
+        {
+          "seat_no": 2,
+          "label": "Chair 2",
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
+        }
+      ]
+    },
+    {
+      "id": "T-12",
+      "table_number": "T-12",
+      "max_seats": 6,
+      "capacity": 6,
+      "zone": "D",
+      "status": "free",
+      "assigned_waiter_id": null,
+      "assigned_waiter_name": null,
+      "waiter": "—",
       "waiter_id": null,
       "current_session_id": null,
       "current_token": 15,
@@ -675,64 +2161,44 @@
         {
           "seat_no": 1,
           "label": "Chair 1",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 2,
           "label": "Chair 2",
-          "phone_active": false
-        }
-      ]
-    },
-    {
-      "id": "T-12",
-      "table_number": "T-12",
-      "max_seats": 6,
-      "capacity": 6,
-      "zone": "D",
-      "status": "free",
-      "assigned_waiter_id": null,
-      "assigned_waiter_name": null,
-      "waiter": null,
-      "waiter_id": null,
-      "current_session_id": null,
-      "current_token": 12,
-      "timeSeated": null,
-      "covers": 0,
-      "billAmount": 0,
-      "group_id": null,
-      "orderItems": [],
-      "linked_tables": [],
-      "seats": [
-        {
-          "seat_no": 1,
-          "label": "Chair 1",
-          "phone_active": false
-        },
-        {
-          "seat_no": 2,
-          "label": "Chair 2",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 3,
           "label": "Chair 3",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 4,
           "label": "Chair 4",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 5,
           "label": "Chair 5",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         },
         {
           "seat_no": 6,
           "label": "Chair 6",
-          "phone_active": false
+          "phone_active": false,
+          "is_direct_claim": false,
+          "claimed_by_seat": null
         }
       ]
     }
@@ -876,16 +2342,75 @@
     }
   ],
   "financials": {
-    "todayRevenue": 47850,
+    "todayRevenue": 49950,
     "collections": {
-      "upi": 28500,
-      "cash": 12450,
+      "upi": 28556.700000000004,
+      "cash": 14550,
       "card": 6900
     },
     "expectedCash": 12450,
     "actualDrawerCash": 12380
   },
-  "bills": [],
+  "bills": [
+    {
+      "id": "b-part-test-2",
+      "table_id": "T-01",
+      "total": 100,
+      "paid_amount": 4,
+      "balance_due": 96,
+      "status": "partial",
+      "method": "cash",
+      "created_at": "2026-11-30T15:10:37.761Z"
+    },
+    {
+      "id": "b-rep-test",
+      "table_id": "T-01",
+      "total": 500,
+      "paid_amount": 500,
+      "balance_due": 0,
+      "status": "paid",
+      "method": "cash",
+      "paid_at": "2026-11-30T15:06:31.064Z",
+      "receipt_code": "RCP-191064",
+      "verify_code": "2GFZCQ"
+    },
+    {
+      "id": "b-part-test",
+      "table_id": "T-01",
+      "total": 100,
+      "paid_amount": 100,
+      "balance_due": 0,
+      "status": "paid",
+      "method": "cash",
+      "paid_at": "2026-11-30T15:06:31.058Z",
+      "receipt_code": "RCP-191058",
+      "verify_code": "EUH1S9"
+    },
+    {
+      "id": "b-void-test",
+      "table_id": "T-01",
+      "total": 500,
+      "paid_amount": 500,
+      "balance_due": 0,
+      "status": "paid",
+      "method": "cash",
+      "paid_at": "2026-11-30T15:06:31.053Z",
+      "receipt_code": "RCP-191053",
+      "verify_code": "0KGPXF"
+    },
+    {
+      "id": "b-disc-test",
+      "table_id": "T-01",
+      "total": 1000,
+      "paid_amount": 1000,
+      "balance_due": 0,
+      "status": "paid",
+      "method": "cash",
+      "paid_at": "2026-11-30T15:06:31.047Z",
+      "receipt_code": "RCP-191047",
+      "verify_code": "NXKDB7"
+    }
+  ],
   "pettyCash": [
     {
       "id": "pc-1793440629981",
@@ -932,6 +2457,78 @@
   ],
   "approvals": [
     {
+      "id": 1796051498092,
+      "type": "Void Bill",
+      "billId": "Bill #b-void-test",
+      "bill_id": "b-void-test",
+      "amount": 500,
+      "discountPct": 0,
+      "requestor": "Cashier",
+      "reason": "Customer dispute",
+      "status": "Pending",
+      "limitRequired": "Manager"
+    },
+    {
+      "id": 1796051498084,
+      "type": "Discount",
+      "billId": "Bill #b-disc-test",
+      "bill_id": "b-disc-test",
+      "amount": 1000,
+      "discountPct": 25,
+      "requestor": "Cashier",
+      "reason": "Discount of 25% exceeds 15% ceiling",
+      "status": "Pending",
+      "limitRequired": "Owner"
+    },
+    {
+      "id": 1796051437757,
+      "type": "Void Bill",
+      "billId": "Bill #b-void-test",
+      "bill_id": "b-void-test",
+      "amount": 500,
+      "discountPct": 0,
+      "requestor": "Cashier",
+      "reason": "Customer dispute",
+      "status": "Pending",
+      "limitRequired": "Manager"
+    },
+    {
+      "id": 1796051437752,
+      "type": "Discount",
+      "billId": "Bill #b-disc-test",
+      "bill_id": "b-disc-test",
+      "amount": 1000,
+      "discountPct": 25,
+      "requestor": "Cashier",
+      "reason": "Discount of 25% exceeds 15% ceiling",
+      "status": "Pending",
+      "limitRequired": "Owner"
+    },
+    {
+      "id": 1796051191055,
+      "type": "Void Bill",
+      "billId": "Bill #b-void-test",
+      "bill_id": "b-void-test",
+      "amount": 500,
+      "discountPct": 0,
+      "requestor": "Cashier",
+      "reason": "Customer dispute",
+      "status": "Pending",
+      "limitRequired": "Manager"
+    },
+    {
+      "id": 1796051191050,
+      "type": "Discount",
+      "billId": "Bill #b-disc-test",
+      "bill_id": "b-disc-test",
+      "amount": 1000,
+      "discountPct": 25,
+      "requestor": "Cashier",
+      "reason": "Discount of 25% exceeds 15% ceiling",
+      "status": "Pending",
+      "limitRequired": "Owner"
+    },
+    {
       "id": 101,
       "type": "Discount",
       "billId": "Bill #b1 (T-02)",
@@ -965,6 +2562,633 @@
       "limitRequired": "Manager"
     }
   ],
-  "sessions": [],
-  "service_requests": []
+  "sessions": [
+    {
+      "id": "ses-T-02-mx2vvend",
+      "code": "SES-7RL1VQ",
+      "table_id": "T-02",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "4812",
+      "language": "en",
+      "status": "active",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T06:24:52.969Z",
+      "expires_at": "2026-11-30T10:24:52.970Z"
+    },
+    {
+      "id": "ses-T-01-mx3ei8ch-3wm0",
+      "code": "SES-8L13BE",
+      "table_id": "T-01",
+      "table_number": "T-01",
+      "group_id": "GRP-4812",
+      "linked_table_id": "T-05",
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "5316",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:06:30.977Z",
+      "expires_at": "2026-11-30T19:06:30.977Z"
+    },
+    {
+      "id": "ses-T-05-mx3ei8e2-w05o",
+      "code": "SES-E6BR7J",
+      "table_id": "T-05",
+      "table_number": "T-05",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "2900",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:06:31.034Z",
+      "expires_at": "2026-11-30T19:06:31.034Z"
+    },
+    {
+      "id": "ses-T-06-mx3ei8f4-r2m3",
+      "code": "SES-W0XRMC",
+      "table_id": "T-06",
+      "table_number": "T-06",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "6998",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:06:31.072Z",
+      "expires_at": "2026-11-30T19:06:31.072Z"
+    },
+    {
+      "id": "ses-T-09-mx3ei8g2-khrm",
+      "code": "SES-5YIMI9",
+      "table_id": "T-09",
+      "table_number": "T-09",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "8816",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:06:31.106Z",
+      "expires_at": "2026-11-30T19:06:31.106Z"
+    },
+    {
+      "id": "ses-T-09-mx3ei8g5-rs68",
+      "code": "SES-1CSEN2",
+      "table_id": "T-09",
+      "table_number": "T-09",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": false,
+      "host_seat": null,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 2,
+      "claimed_chairs": [
+        2
+      ],
+      "group_code": "1670",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:06:31.109Z",
+      "expires_at": "2026-11-30T19:06:31.109Z"
+    },
+    {
+      "id": "ses-T-10-mx3ei8gn-gjjk",
+      "code": "SES-CUB1KO",
+      "table_id": "T-10",
+      "table_number": "T-10",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "1051",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:06:31.127Z",
+      "expires_at": "2026-11-30T19:06:31.127Z"
+    },
+    {
+      "id": "ses-T-10-mx3ei8gq-aqvy",
+      "code": "SES-5XSJ10",
+      "table_id": "T-10",
+      "table_number": "T-10",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": false,
+      "host_seat": null,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 2,
+      "claimed_chairs": [
+        2
+      ],
+      "group_code": "4279",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:06:31.130Z",
+      "expires_at": "2026-11-30T19:06:31.130Z"
+    },
+    {
+      "id": "ses-T-12-mx3ei8h0-lomi",
+      "code": "SES-EWO2KI",
+      "table_id": "T-12",
+      "table_number": "T-12",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 2,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [
+        2
+      ],
+      "seats_count": 2,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1,
+        2
+      ],
+      "group_code": "5444",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:06:31.140Z",
+      "expires_at": "2026-11-30T19:06:31.140Z"
+    },
+    {
+      "id": "ses-T-05-mx3eniqx-souk",
+      "code": "SES-BGW9DS",
+      "table_id": "T-05",
+      "table_number": "T-05",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "3371",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:10:37.737Z",
+      "expires_at": "2026-11-30T19:10:37.737Z"
+    },
+    {
+      "id": "ses-T-05-mx3enir5-9ehs",
+      "code": "SES-230BRD",
+      "table_id": "T-05",
+      "table_number": "T-05",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "4640",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:10:37.745Z",
+      "expires_at": "2026-11-30T19:10:37.745Z"
+    },
+    {
+      "id": "ses-T-09-mx3enit2-l20o",
+      "code": "SES-WHQBOR",
+      "table_id": "T-09",
+      "table_number": "T-09",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "9889",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:10:37.814Z",
+      "expires_at": "2026-11-30T19:10:37.814Z"
+    },
+    {
+      "id": "ses-T-09-mx3enit5-5b2m",
+      "code": "SES-E9EDV2",
+      "table_id": "T-09",
+      "table_number": "T-09",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": false,
+      "host_seat": null,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 2,
+      "claimed_chairs": [
+        2
+      ],
+      "group_code": "4082",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:10:37.817Z",
+      "expires_at": "2026-11-30T19:10:37.817Z"
+    },
+    {
+      "id": "ses-T-10-mx3enitu-nntx",
+      "code": "SES-0NVZ31",
+      "table_id": "T-10",
+      "table_number": "T-10",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "3489",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:10:37.842Z",
+      "expires_at": "2026-11-30T19:10:37.842Z"
+    },
+    {
+      "id": "ses-T-10-mx3enitx-ej8x",
+      "code": "SES-8B6T7M",
+      "table_id": "T-10",
+      "table_number": "T-10",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": false,
+      "host_seat": null,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 2,
+      "claimed_chairs": [
+        2
+      ],
+      "group_code": "7470",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:10:37.845Z",
+      "expires_at": "2026-11-30T19:10:37.845Z"
+    },
+    {
+      "id": "ses-T-01-mx3eot8c-djtr",
+      "code": "SES-JI91YV",
+      "table_id": "T-01",
+      "table_number": "T-01",
+      "group_id": "GRP-4812",
+      "linked_table_id": "T-05",
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "7737",
+      "language": "en",
+      "status": "active",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:11:37.980Z",
+      "expires_at": "2026-11-30T19:11:37.980Z"
+    },
+    {
+      "id": "ses-T-05-mx3eotak-lcec",
+      "code": "SES-IAKGIS",
+      "table_id": "T-05",
+      "table_number": "T-05",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "6471",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:11:38.060Z",
+      "expires_at": "2026-11-30T19:11:38.060Z"
+    },
+    {
+      "id": "ses-T-05-mx3eotau-h89u",
+      "code": "SES-9SB4C5",
+      "table_id": "T-05",
+      "table_number": "T-05",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "3746",
+      "language": "en",
+      "status": "active",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:11:38.070Z",
+      "expires_at": "2026-11-30T19:11:38.070Z"
+    },
+    {
+      "id": "ses-T-06-mx3eotc3-z6bc",
+      "code": "SES-Q241TI",
+      "table_id": "T-06",
+      "table_number": "T-06",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "8556",
+      "language": "en",
+      "status": "active",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:11:38.115Z",
+      "expires_at": "2026-11-30T19:11:38.115Z"
+    },
+    {
+      "id": "ses-T-09-mx3eotd4-c44m",
+      "code": "SES-4QOHNE",
+      "table_id": "T-09",
+      "table_number": "T-09",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "1359",
+      "language": "en",
+      "status": "active",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:11:38.152Z",
+      "expires_at": "2026-11-30T19:11:38.152Z"
+    },
+    {
+      "id": "ses-T-09-mx3eotd7-73r0",
+      "code": "SES-Y4ZE25",
+      "table_id": "T-09",
+      "table_number": "T-09",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": false,
+      "host_seat": null,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 2,
+      "claimed_chairs": [
+        2
+      ],
+      "group_code": "2922",
+      "language": "en",
+      "status": "active",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:11:38.155Z",
+      "expires_at": "2026-11-30T19:11:38.155Z"
+    },
+    {
+      "id": "ses-T-10-mx3eotdq-oamp",
+      "code": "SES-Q9S0U7",
+      "table_id": "T-10",
+      "table_number": "T-10",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1
+      ],
+      "group_code": "4025",
+      "language": "en",
+      "status": "active",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:11:38.174Z",
+      "expires_at": "2026-11-30T19:11:38.174Z"
+    },
+    {
+      "id": "ses-T-10-mx3eotdt-deyn",
+      "code": "SES-VE42S0",
+      "table_id": "T-10",
+      "table_number": "T-10",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 1,
+      "is_host": false,
+      "host_seat": null,
+      "guest_seats": [],
+      "seats_count": 1,
+      "chair_id": 2,
+      "claimed_chairs": [
+        2
+      ],
+      "group_code": "4882",
+      "language": "en",
+      "status": "active",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:11:38.177Z",
+      "expires_at": "2026-11-30T19:11:38.177Z"
+    },
+    {
+      "id": "ses-T-12-mx3eote5-2we0",
+      "code": "SES-6ZW6W0",
+      "table_id": "T-12",
+      "table_number": "T-12",
+      "group_id": null,
+      "linked_table_id": null,
+      "party_size": 2,
+      "is_host": true,
+      "host_seat": 1,
+      "guest_seats": [
+        2
+      ],
+      "seats_count": 2,
+      "chair_id": 1,
+      "claimed_chairs": [
+        1,
+        2
+      ],
+      "group_code": "7344",
+      "language": "en",
+      "status": "expired",
+      "advance_paid": 0,
+      "created_at": "2026-11-30T15:11:38.189Z",
+      "expires_at": "2026-11-30T19:11:38.189Z"
+    }
+  ],
+  "service_requests": [],
+  "payments": [
+    {
+      "id": "pay-1796051191074-9cac",
+      "session_id": "ses-T-06-mx3ei8f4-r2m3",
+      "mode": "by_seat",
+      "seat": 1,
+      "amount": 2000,
+      "status": "completed",
+      "created_at": "2026-11-30T15:06:31.074Z"
+    },
+    {
+      "id": "pay-1796051498118-0gt0",
+      "session_id": "ses-T-06-mx3eotc3-z6bc",
+      "mode": "by_seat",
+      "seat": 1,
+      "amount": 2000,
+      "status": "completed",
+      "created_at": "2026-11-30T15:11:38.118Z"
+    }
+  ],
+  "receipts": [],
+  "dayCloseRecords": [
+    {
+      "date": "2026-11-30",
+      "business_date": "2026-11-30",
+      "total_revenue": 49950,
+      "collections": {
+        "upi": 28518.9,
+        "cash": 14550,
+        "card": 6900
+      },
+      "expected_cash": 14550,
+      "actual_drawer_cash": 12380,
+      "discrepancy": -2170,
+      "closed_at": "2026-11-30T15:06:31.085Z",
+      "status": "closed"
+    },
+    {
+      "date": "2026-11-30",
+      "business_date": "2026-11-30",
+      "total_revenue": 49950,
+      "collections": {
+        "upi": 28537.800000000003,
+        "cash": 14550,
+        "card": 6900
+      },
+      "expected_cash": 14550,
+      "actual_drawer_cash": 12380,
+      "discrepancy": -2170,
+      "closed_at": "2026-11-30T15:10:37.785Z",
+      "status": "closed"
+    },
+    {
+      "date": "2026-11-30",
+      "business_date": "2026-11-30",
+      "total_revenue": 49950,
+      "collections": {
+        "upi": 28556.700000000004,
+        "cash": 14550,
+        "card": 6900
+      },
+      "expected_cash": 14550,
+      "actual_drawer_cash": 12380,
+      "discrepancy": -2170,
+      "closed_at": "2026-11-30T15:11:38.128Z",
+      "status": "closed"
+    }
+  ],
+  "groups": []
 }
